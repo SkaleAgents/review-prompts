@@ -22,12 +22,13 @@ A split between what a linter should gate in CI and what an assistant should rea
 
 ## What the review reads, and what it does not prove
 
-Coverage is read from each project's own check list on 10 December 2026: the kube-score check list, the Polaris reliability checks, and the KubeLinter checks. Check lists change, so confirm the rule names in the project docs. Kubescape and other scanners are not compared here. The SkaleAgents scanner checks three of these items by rule: a single replica with no autoscaler (K8S011), a missing readiness probe (K8S009), and a missing liveness probe (K8S010). That is fewer rules than any of the three linters. What SkaleAgents adds is the review prompt, which you run in your own assistant on Kubernetes and Terraform together, and an MCP tool that applies the same rules in your editor. The linters read Kubernetes objects. A single-node database defined in Terraform is outside what they read.
+Coverage is read from each project's own check list on 10 December 2026: the kube-score check list, the Polaris reliability checks, and the KubeLinter checks. Check lists change, so confirm the rule names in the project docs. Kubescape's control library has readiness and liveness probe controls (C-0018 and C-0056), and its control names show none for replica count, PodDisruptionBudget, or spread, so confirm in its docs before you rely on it for those. Other scanners are not compared here. The SkaleAgents scanner checks three of these items by rule: a single replica with no autoscaler (K8S011), a missing readiness probe (K8S009), and a missing liveness probe (K8S010). That is fewer rules than any of the three linters. What SkaleAgents adds is the review prompt, which you run in your own assistant on Kubernetes and Terraform together, and an MCP tool that applies the same rules in your editor. The linters read Kubernetes objects. A single-node database defined in Terraform is outside what they read.
 
 ## Tools to use with it
 
 - [kube-score check list](https://github.com/zegl/kube-score/blob/master/README_CHECKS.md): Replicas, PodDisruptionBudget, host anti-affinity, topology spread, probes, rolling update.
 - [Polaris reliability checks](https://github.com/FairwindsOps/polaris/blob/master/docs/checks/reliability.md): Missing replicas, PodDisruptionBudget, topology spread, readiness and liveness probes.
+- [Kubescape controls](https://github.com/kubescape/regolibrary/tree/master/controls): The control library, including the readiness and liveness probe controls.
 - [KubeLinter checks](https://github.com/stackrox/kube-linter/blob/main/docs/generated/checks.md): Minimum replicas, anti-affinity, probes, PodDisruptionBudget settings.
 - [Kubernetes single point of failure review](https://skaleagents.com/resources/kubernetes-single-point-of-failure-review): The checklist and prompt this page builds on.
 
