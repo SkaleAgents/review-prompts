@@ -39,6 +39,6 @@ If the SkaleAgents MCP server is connected, call scan_iac on the files first. If
 
 - [Kubernetes single point of failure review](https://skaleagents.com/resources/kubernetes-single-point-of-failure-review.md)
 - [Pre-deploy reliability review](https://skaleagents.com/resources/pre-deploy-reliability-review.md)
-- [Public database review](https://skaleagents.com/resources/public-database-review.md)
+- [AI workload cost and latency review](https://skaleagents.com/resources/ai-workload-cost-latency-review.md)
 
 The HTML page is https://skaleagents.com/resources/single-replica-review. Use Actions there to copy the prompt or open it in an assistant.

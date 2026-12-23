@@ -11,7 +11,7 @@ Each file has a checklist and a prompt. Paste the prompt into your assistant wit
 - [AI workload cost and latency review](resources/ai-workload-cost-latency-review.md): A checklist for the infrastructure and request settings behind a jump in token spend or latency on an AI feature.
 - [App and infrastructure review checklist](resources/app-and-infra-review-checklist.md): One reusable checklist for the files a change touches in an app repository: infrastructure, CI, dependencies, and committed secrets.
 - [Container privilege review](resources/container-privilege-review.md): A checklist for pods, Compose files, and Dockerfiles that run with more privilege than the process needs.
-- [Dependency CVE scan](resources/dependency-cve-scan.md): A checklist and prompt for finding known CVEs in the exact package versions your lockfiles pin.
+- [Dependency CVE scan](resources/dependency-cve-scan.md): A checklist and prompt for finding known vulnerabilities (CVEs) in the exact package versions your lockfiles pin.
 - [Kubernetes single point of failure review](resources/kubernetes-single-point-of-failure-review.md): A checklist and prompt for an AI review of a Kubernetes deployment config: one replica, no disruption budget, no spread, no readiness probe, one database or load balancer.
 - [Kubernetes SPOF check: linter or AI review](resources/kubernetes-spof-linter-or-ai-review.md): What kube-score, Polaris and KubeLinter already check for single points of failure in Kubernetes manifests, and what an AI review adds on top of them.
 - [Open ingress rule review](resources/open-ingress-rule-review.md): A checklist for catching a 0.0.0.0/0 ingress rule in a Terraform change before it merges.
